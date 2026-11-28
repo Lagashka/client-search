@@ -104,11 +104,12 @@ FRESH_DAYS = 21
 CTA_VARIANTS = ["A", "B", "C"]   # 17.11 «Видео без владельца»: A — «снимаете, заявки приходят?», B — «видео отнимает время?», C — Старт 19 000 ₽
 
 HOT_CHANNELS = ["editors_video", "vakansii_reelsmaker", "SearchEditorr", "reelsmaker_tinder", "GetJob_videoedit",
-                "montage_free", "reelsmakervacancy", "Panteon_WORK", "Content_Jobss", "allvideomakers", "nimb_job",
-                "reelsclubdi", "montage_job", "ECvacancy", "montazh_geo", "freelancer_rabota_doma", "Fm_ReelsMaker",
-                "motiondisgnfreelanc",
+                "reelsmakervacancy", "Panteon_WORK", "Content_Jobss", "nimb_job", "montage_job", "montazh_geo",
+                # 29.11: убраны мёртвые (последний пост ≥ месяц назад или канала нет): montage_free, allvideomakers, reelsclubdi,
+                # ECvacancy, freelancer_rabota_doma, Fm_ReelsMaker, motiondisgnfreelanc, digital_vakansii, smmvacancy
+                "normrabota",          # 29.11: живой, много видео/SMM-вакансий
                 # 17.11: SMM, маркетологи, контент-менеджеры — те, кто решает, как закрыть видео в компании
-                "vakansii_smm", "marketing_jobs", "digital_vakansii", "smmvacancy"]
+                "vakansii_smm", "marketing_jobs"]
 
 NICHES = {
     "finance": ["ипотек", "кредит", "брокер", "финанс", "инвест", "страхов", "налог", "бухгалт", "вычет"],
