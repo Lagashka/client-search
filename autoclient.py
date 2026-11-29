@@ -109,6 +109,7 @@ HOT_CHANNELS = ["editors_video", "vakansii_reelsmaker", "SearchEditorr", "reelsm
                 # ECvacancy, freelancer_rabota_doma, Fm_ReelsMaker, motiondisgnfreelanc, digital_vakansii, smmvacancy
                 "normrabota",          # 29.11: живой, много видео/SMM-вакансий
                 "workhunterreel",      # 29.11: Work Hunter | Заказы на Монтаж (Егор), ~3 поста в день, контакты @ в тексте
+                "motionhunter",        # 29.11: Motion designer hunter — вакансии монтаж/моушен (вперемешку с резюме, их отсеет фильтр)
                 # 17.11: SMM, маркетологи, контент-менеджеры — те, кто решает, как закрыть видео в компании
                 "vakansii_smm", "marketing_jobs"]
 
